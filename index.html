@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logistics Tycoon — GNDZ Technologies</title>
+  <meta name="description" content="Logistics Tycoon: Kendi lojistik imparatorluğunu kur, filonu yönet ve küresel pazarda büyü. GNDZ Technologies tarafından geliştirildi." />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #121826;
+      --border: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --green: #10b981;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #13203b 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--green);
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 540px;
+      margin: 0 auto 28px;
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 14px 28px;
+      border-radius: 12px;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .cta:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin-top: 36px;
+      text-align: left;
+    }
+
+    .feature {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .feature h3 {
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+
+    .feature p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">Google Play'de Yayında</div>
+    <h1>Logistics Tycoon</h1>
+    <p class="subtitle">
+      Kendi taşımacılık şirketini kur, araç filonu yönet, kârlı rotaları planla ve lojistik imparatorluğunu büyüt.
+    </p>
+
+    <a
+      class="cta"
+      href="https://play.google.com/store/apps/details?id=com.gndztech.logisticstycoon"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Google Play'den İndir
+    </a>
+
+    <section class="features">
+      <div class="feature">
+        <h3>Filo Yönetimi</h3>
+        <p>Araçlarını satın al, geliştir ve sevkiyat kapasiteni artır.</p>
+      </div>
+      <div class="feature">
+        <h3>Stratejik Rotalar</h3>
+        <p>Farklı yük ve mesafe seçenekleriyle en yüksek kârı hedefle.</p>
+      </div>
+      <div class="feature">
+        <h3>Çoklu Dil Desteği</h3>
+        <p>Türkçe, İngilizce ve Almanca arayüz seçenekleriyle oyna.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 GNDZ Technologies</span>
+      <div style="display: flex; gap: 16px;">
+        <a href="app-ads.txt">app-ads.txt</a>
+        <a href="https://play.google.com/store/apps/details?id=com.gndztech.logisticstycoon" target="_blank" rel="noopener noreferrer">Play Store</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
